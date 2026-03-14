@@ -1,0 +1,16 @@
+# Python (Backend)
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Flutter (Mobile)
+.dart_tool/
+build/
+ios/.generated/
+android/app/src/main/res/drawables/
+*.iml
+
+# Web
+node_modules/
+.DS_Store (if on Mac)

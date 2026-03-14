@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini TTS Studio Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <button class="mobile-toggle" id="mobileToggle">⚙️ Settings</button>
+
+        <aside class="sidebar" id="sidebar">
+            <div class="glass-card">
+                <h2>Settings</h2>
+                
+                <div class="control-group">
+                    <label>Accent</label>
+                    <select id="accent">
+                        <option>English (US)</option>
+                        <option>English (UK)</option>
+                        <option>English (India)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="voice">Voice</label>
+                    <select id="voice">
+                        <option value="Achernar">Achernar (Female)</option>
+                        <option value="Achird">Achird (Male)</option>
+                        <option value="Algenib">Algenib (Male)</option>
+                        <option value="Algieba">Algieba (Male)</option>
+                        <option value="Alnilam">Alnilam (Male)</option>
+                        <option value="Aoede">Aoede (Female)</option>
+                        <option value="Autonoe">Autonoe (Female)</option>
+                        <option value="Callirrhoe">Callirrhoe (Female)</option>
+                        <option value="Charon">Charon (Male)</option>
+                        <option value="Despina">Despina (Female)</option>
+                        <option value="Enceladus">Enceladus (Male)</option>
+                        <option value="Erinome">Erinome (Female)</option>
+                        <option value="Fenrir">Fenrir (Male)</option>
+                        <option value="Gacrux">Gacrux (Female)</option>
+                        <option value="Iapetus">Iapetus (Male)</option>
+                        <option value="Kore">Kore (Female)</option>
+                        <option value="Laomedeia">Laomedeia (Female)</option>
+                        <option value="Leda">Leda (Female)</option>
+                        <option value="Orus">Orus (Male)</option>
+                        <option value="Puck">Puck (Male)</option>
+                        <option value="Pulcherrima">Pulcherrima (Female)</option>
+                        <option value="Rasalgethi">Rasalgethi (Male)</option>
+                        <option value="Sadachbia">Sadachbia (Male)</option>
+                        <option value="Sadaltager">Sadaltager (Male)</option>
+                        <option value="Schedar">Schedar (Male)</option>
+                        <option value="Sulafat">Sulafat (Female)</option>
+                        <option value="Umbriel">Umbriel (Male)</option>
+                        <option value="Vindemiatrix">Vindemiatrix (Female)</option>
+                        <option value="Zephyr">Zephyr (Female)</option>
+                        <option value="Zubenelgenubi">Zubenelgenubi (Male)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label>Speed: <span id="speedValue">1.0x</span></label>
+                    <input type="range" id="speed" min="0.5" max="2.0" step="0.05" value="1.0">
+                </div>
+
+                <div class="control-group">
+                    <label>Volume: <span id="gainValue">0 dB</span></label>
+                    <input type="range" id="gain" min="-10" max="10" step="0.5" value="0">
+                </div>
+
+                <div class="control-group">
+                    <label>Voice Style</label>
+                    <textarea id="style" rows="4">Professional career coach, Warm, Confident, Clear articulation, Conversational tone</textarea>
+                </div>
+                
+                <button class="close-sidebar" id="closeSidebar">Apply & Close</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="glass-card main-glass">
+                <h1>🎙️ Gemini TTS Studio</h1>
+                
+                <div class="input-section">
+                    <label>Script Content</label>
+                    <textarea id="content" placeholder="Type what the coach should say..."></textarea>
+                </div>
+
+                <div class="actions">
+                    <button id="generateBtn" class="primary-btn">Generate Audio</button>
+                    <div id="loader" class="loader">✨ Processing...</div>
+                </div>
+
+                <div id="outputContainer" class="output-container">
+                    <audio id="audioPlayer" controls></audio>
+                    <a id="downloadLink" class="download-btn" download="tts.mp3">Download MP3</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
